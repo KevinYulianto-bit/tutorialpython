@@ -95,4 +95,3 @@ pesan += " selamat pagi!"
 print(pesan)
 
 #################################################################################
-FUNGSI FOR WELL DO ( MINGGU SELANJUTNYA)
